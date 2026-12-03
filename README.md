@@ -51,4 +51,4 @@
 * **Безопасность:** вынести API-ключ Roboflow в `.env` или секреты Colab.
 
 ---
-
+Dataset:https://universe.roboflow.com/kirill-germesov/tesla-tweet-predictor
